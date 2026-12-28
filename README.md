@@ -16,4 +16,4 @@ More projects, including Prism Photo and the OBS Platform, are on [brobertiello.
 
 ### Contact
 
-[brobertiello.com](https://brobertiello.com) · [LinkedIn](https://www.linkedin.com/in/brandon-robertiello)
+[brobertiello.com](https://brobertiello.com) · [LinkedIn](https://www.linkedin.com/in/brobertiello)
